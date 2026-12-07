@@ -12,6 +12,9 @@ description: >
 
 logo: /images/twdns.jpg
 
+github:
+  username: tomwdns
+
 show_downloads: false
 
 theme: jekyll-theme-minimal
