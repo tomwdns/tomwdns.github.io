@@ -28,3 +28,7 @@ title: Wissenschaftlicher Werdegang
 
 2019<br>
 **Bachelor of Arts, Sprach-, Literatur- und Kulturwissenschaften (Anglistik/Amerikanistik & Romanistik)**, Technische Universität Dresden
+
+* * *
+
+[Zurück](./)

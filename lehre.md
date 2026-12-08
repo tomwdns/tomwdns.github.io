@@ -19,3 +19,7 @@ title: Lehrveranstaltungen
 - **Programmieren (Python) für Geistes- und Sozialwissenschaftler:innen**
     - WS 2026/27, Technische Universität Dresden
     - SS 2026, Technische Universität Dresden
+
+* * *
+
+[Zurück](./)
