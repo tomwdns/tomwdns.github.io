@@ -1,9 +1,8 @@
 ---
 layout: default
-title: Lehrveranstaltungen
 ---
 
-## Lehre
+## Lehrerfahrung
 
 - **Altitalienisch: Aspekte der internen und externen Sprachgeschichte**
     - WS 2026/27, Universität Leipzig

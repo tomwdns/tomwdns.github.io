@@ -1,6 +1,5 @@
 ---
 layout: default
-title: Wissenschaftlicher Werdegang
 ---
 
 ## Wissenschaftlicher Werdegang
